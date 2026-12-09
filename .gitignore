@@ -1,0 +1,9 @@
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+node_modules/
+.angular/
+dist/
+api/TaskBoard.Api/wwwroot/
